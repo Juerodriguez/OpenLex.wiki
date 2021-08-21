@@ -1,138 +1,53 @@
-commit c1d1c4434a88ca82d3b5f5d79a368af0ec241f35
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Fri Aug 20 19:22:06 2021 -0300
-
-    Update README.md
-
- 1 file changed, 2 insertions(+)
-
-commit a931ee665f99a4ea25fb739baeaca8a8931dfe83
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Tue Aug 17 23:01:10 2021 -0300
-
-    Apply suggestions from code review
-
- 1 file changed, 1 insertion(+), 1 deletion(-)
-
-commit c9da538d74e9199c524813963e4061038d34de81
-Merge: 0a0d060 051647f
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Mon Aug 16 16:48:31 2021 -0300
-
-    Merge branch 'master' into add-group-manager
-
-commit 58902b229f21b7db3af10af7e8f020c3124760da
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Thu Jul 22 09:30:23 2021 -0300
-
-    Task schedule at Midnight
-
- 1 file changed, 1 insertion(+), 1 deletion(-)
-
-commit 17bf30e017cc1a0fe1fa96b0de7b1d247e3ec636
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Sat Jul 17 10:30:37 2021 -0300
-
-    Update models/db_pydoctor.py
-
- 1 file changed, 1 insertion(+), 1 deletion(-)
-
-commit 5e6bc4d01aaf18c6eb77419325ef86a1d9b6e55a
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Mon Jul 12 13:33:37 2021 -0300
-
-    Delete test_a_user.py
-
- 1 file changed, 35 deletions(-)
-
-commit e3b749aa07a99fa3cfbfcb3c5fb323a1396370b9
-Merge: 4aeeedc 0aa15f6
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Sun Jul 11 15:15:56 2021 -0300
-
-    Merge branch 'master' into fix-10-separatedfolders
-
-commit 4aeeedc0701e209bd14bbb6dd5087c8efbed7236
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Sun Jul 11 15:12:18 2021 -0300
-
-    Apply suggestions from code review
-
- 1 file changed, 1 insertion(+), 2 deletions(-)
-
-commit 28ebc2269af506847ad3e5e2c29f5aaa82571022
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Wed Jun 30 10:06:01 2021 -0300
-
-    Update modules/filtro_carga_csv/filtro.py
-
- 1 file changed, 1 deletion(-)
-
-commit 1ba814d8c657a5bffa2ab622a90fef3de582b1ec
-Merge: 511c980 1ad787f
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Fri Jun 18 23:32:49 2021 -0300
-
-    Merge pull request #10 from eamanu/fix-zipfile
-    
-    fix zip files
-
-commit c2c294ca26b9dab4f7d0fe1c82a88e3fa1b280af
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Mon Jun 14 11:22:31 2021 -0300
-
-    Update filtro.py
-    
-    Verified PEP8 using flake8
-
- 1 file changed, 23 insertions(+), 16 deletions(-)
-
-commit 0090be58b5dff54658f16188e68987f0bdd5a74a
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Sat Jun 12 18:42:51 2021 -0300
-
-    Apply suggestions from code review
-    
-    Co-authored-by: Emmanuel Arias <eamanu@yaerobi.com>
-
- 1 file changed, 3 insertions(+), 3 deletions(-)
-
-commit 92366da7db3cdb523d6120b08766072deab70898
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Sat Jun 12 17:01:09 2021 -0300
-
-    Delete requirements.txt
-
- 1 file changed, 4 deletions(-)
-
-commit 90a4e53cc1deb8ce9902c7efadf6c5663a650599
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Sat Jun 12 16:59:45 2021 -0300
-
-    Commit with All suggested changes in script
-
- 1 file changed, 14 insertions(+), 23 deletions(-)
-
-commit 8c992c8e0adf4329a01243cd5527ae7244454bce
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Sat Jun 12 15:58:37 2021 -0300
-
-    Update filtro.py
-
- 1 file changed, 2 insertions(+), 2 deletions(-)
-
-commit a330a9bfb41cc3e57190f8da1cfff44a03856508
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Tue May 18 06:45:35 2021 -0300
-
-    Delete LICENSE
-
- 1 file changed, 674 deletions(-)
-
-commit 5a11bb09e73cc6deba73acdedb359cd9e4c91028
-Author: Rodriguez Juan <73370773+Juerodriguez@users.noreply.github.com>
-Date:   Mon Apr 12 15:33:58 2021 -0300
-
-    Cambio del nombre de variables y funciones
-
- 1 file changed, 17 insertions(+), 17 deletions(-)
+Git log table:
+| Commit  | Date       | Summary                                            | Stats                                              |
+| ------- | ---------- | -------------------------------------------------- | -------------------------------------------------- | 
+| 75fca2b | 2021-08-16 | Tests othertables                                  | 4 files changed, 77 insertions(+)
+| 0a0d060 | 2021-08-16 | Fix test, forget change and controller             | 3 files changed, 12 insertions(+), 2 deletions(-)
+| 595d168 | 2021-08-14 | Suggested changes                                  | 1 file changed, 1 insertion(+), 1 deletion(-)
+| 31859b7 | 2021-08-14 | Add comment                                        | 1 file changed, 1 insertion(+), 1 deletion(-)
+| d1e1a53 | 2021-08-14 | Add config and optimice code                       | 2 files changed, 7 insertions(+), 4 deletions(-)
+| 8b698f0 | 2021-08-14 | fix test                                           | 1 file changed, 1 insertion(+), 1 deletion(-)
+| d0b41f0 | 2021-08-09 | tests add login fixture and asserts                | 9 files changed, 35 insertions(+), 384 deletions(-)
+| 2469569 | 2021-08-09 | replace datetime with request.now                  | 1 file changed, 3 insertions(+), 5 deletions(-)
+| 567f40b | 2021-08-09 | Optimization code delete link agenda               | 2 files changed, 2 insertions(+), 8 deletions(-)
+| aa187ef | 2021-08-09 | suggested changes                                  | 4 files changed, 28 insertions(+), 18 deletions(-)
+| 9586f8f | 2021-08-08 | clean comments                                     | 1 file changed, 12 deletions(-)
+| ae6e32d | 2021-08-08 | control of changes in the expedients               | 2 files changed, 54 insertions(+), 1 deletion(-)
+| 0b5c4f4 | 2021-08-04 | fix issue in test agenda with date                 | 2 files changed, 1 insertion(+), 28 deletions(-)
+| b05cbe2 | 2021-08-04 | tests update                                       | 1 file changed, 2 insertions(+), 3 deletions(-)
+| 8204319 | 2021-08-04 | group manager                                      | 4 files changed, 65 insertions(+)
+| 545c441 | 2021-08-04 | Auto Assign role admin                             | 1 file changed, 9 insertions(+), 1 deletion(-)
+| f1059be | 2021-07-29 | Test version                                       | 3 files changed, 14 insertions(+), 4 deletions(-)
+| 0ed8d1c | 2021-07-25 | Suggested changes and rename files by issue 44     | 3 files changed, 30 insertions(+), 3 deletions(-)
+| b532c13 | 2021-07-21 | test for the agenda view attribute                 | 1 file changed, 26 insertions(+)
+| ab4bd55 | 2021-07-21 | Added reminder by integrating email                | 3 files changed, 47 insertions(+), 1 deletion(-)
+| 0579c24 | 2021-07-17 | tests                                              | 1 file changed, 27 insertions(+)
+| df7c7bc | 2021-07-16 | Add message error in Agenda.expediente_id field    | 2 files changed, 10 insertions(+), 1 deletion(-)
+| 6f8b026 | 2021-07-16 | Add tests                                          | 1 file changed, 39 insertions(+)
+| 71281fa | 2021-07-16 | Merge branch 'master' into fix-47-calendar         | 
+| ee69565 | 2021-07-12 | Merge branch 'fix-10-separatedfolders' of https://github.com/Juerodriguez/OpenLex into fix-10-separatedfolders | 
+| 61b2b50 | 2021-07-12 | Add last suggest in comments                       | 1 file changed, 12 insertions(+), 10 deletions(-)
+| 70785fb | 2021-07-12 | Add suggest flake8                                 | 1 file changed, 4 insertions(+), 4 deletions(-)
+| 48da55d | 2021-07-12 | Add fixture login in tests                         | 4 files changed, 29 insertions(+), 42 deletions(-)
+| f3f913f | 2021-07-11 | add suggestion                                     | 1 file changed, 26 insertions(+), 31 deletions(-)
+| 153c741 | 2021-07-11 | fix temporal pdf                                   | 1 file changed, 9 insertions(+), 3 deletions(-)
+| 9ccef39 | 2021-07-10 | import pytest                                      | 1 file changed, 3 insertions(+)
+| 2c14d47 | 2021-07-10 | test_skip_download                                 | 1 file changed, 3 insertions(+), 2 deletions(-)
+| 8715a98 | 2021-07-10 | tests                                              | 2 files changed, 26 insertions(+), 17 deletions(-)
+| d9e6a3d | 2021-07-09 | Fix issue 47 in calendar view                      | 1 file changed, 1 insertion(+)
+| 4086d4f | 2021-07-08 | Requeriments                                       | 2 files changed, 3 insertions(+), 4 deletions(-)
+| e77a663 | 2021-07-07 | add movement writings                              | 1 file changed, 32 insertions(+), 9 deletions(-)
+| f8f4c49 | 2021-07-02 | Urgent task relate with expediente in dashboard view | 1 file changed, 5 insertions(+), 2 deletions(-)
+| a656ed8 | 2021-07-02 | Hidden link agenda                                 | 1 file changed, 7 insertions(+)
+| 6252047 | 2021-07-01 | Download zip separated folders                     | 1 file changed, 44 insertions(+), 4 deletions(-)
+| aad2f09 | 2021-06-30 | Import csv to role admin tables                    | 5 files changed, 34 insertions(+), 4 deletions(-)
+| aa8a4a2 | 2021-06-30 | Role admin uplaod                                  | 5 files changed, 29 insertions(+), 1 deletion(-)
+| ee92f59 | 2021-06-25 | Suggested changes and commit                       | 1 file changed, 15 insertions(+), 15 deletions(-)
+| e5c2d85 | 2021-06-25 | git pull upstream master git push origin masterMerge branch 'master' of https://github.com/Juerodriguez/OpenLex into fix-10-exportfiles | 
+| 060e3b0 | 2021-06-24 | Test upload data, Download zip and change format video to mp4 | 2 files changed, 37 insertions(+), 11 deletions(-)
+| db001f4 | 2021-06-23 | Revision con flask8                                | 1 file changed, 10 insertions(+), 13 deletions(-)
+| de9c85a | 2021-06-18 | Merge branch 'fix-10-exportfiles' of https://github.com/Juerodriguez/OpenLex | 
+| 511c980 | 2021-06-18 | avances                                            | 1 file changed, 8 insertions(+), 8 deletions(-)
+| 4291f0e | 2021-06-16 | Export data from movimiento table relate to a field id from the expediente table | 1 file changed, 28 insertions(+)
+| e9834f8 | 2021-06-14 | Relate between tables movimiento and agenda, update dashboard/view | 2 files changed, 4 insertions(+), 1 deletion(-)
+| 4e1f706 | 2021-04-12 | Modulo para filtrado de csv en tablas con una variable | 4 files changed, 733 insertions(+)
