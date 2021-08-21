@@ -61,10 +61,11 @@ The administrator section was enabled.
 > > * Complete an option to view the changes in the files of a group, title of the file, date of modification, user who modifies it and group to which it belongs. [Incomplete development](https://github.com/PyAr/OpenLex/pull/64)
 
 ## Summary Work Done
-![](https://user-images.githubusercontent.com/73370773/130298837-62e75795-ddc9-4f7d-9df7-55e3b39ebe73.jpg)
-* [Pull Request list](https://github.com/PyAr/OpenLex/pulls?q=is%3Apr+author%3A%40me+is%3Aclosed)
+![](https://user-images.githubusercontent.com/73370773/130309291-6e106383-4d51-4f5f-9cb4-5e2eb2bf4a2c.png)
+* [Pull Request list](https://github.com/PyAr/OpenLex/pulls?q=is%3Apr+author%3AJuerodriguez+is%3Aclosed+)
 * [Last Pull Request, Date 16/08/2021](https://github.com/PyAr/OpenLex/pull/67)
 * [commits](https://github.com/PyAr/OpenLex/commits?author=Juerodriguez)
 * [Last commit, Date 16/08/2021](https://github.com/PyAr/OpenLex/commit/75fca2bd15c8fb32afcbe4ec64d3ce538ce541d7)
+
 
 
